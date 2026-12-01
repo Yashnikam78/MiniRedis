@@ -1,6 +1,3 @@
-Here's a cleaned-up version — copy and paste directly into your `README.md`:
-
-```markdown
 # MiniRedis
 
 A lightweight in-memory key-value store built from scratch in Java.
